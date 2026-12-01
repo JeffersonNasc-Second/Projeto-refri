@@ -76,10 +76,20 @@
     }
 }
 
+@keyframes variantImg {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0px); }
+}
+
 .item img.fruit {
     animation: toActive 0.5s ease-in-out 1;
 }
 
 .item .title {
     animation: toActive 0.5s ease-in-out 1;
+}
+
+.item .refri {
+    animation: variantImg 3s ease-in-out 1;
 }
