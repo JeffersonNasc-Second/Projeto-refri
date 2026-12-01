@@ -1,5 +1,28 @@
 @charset "UTF-8";
 
+/* Configurações das Paletas de Cores*/
+    
+:root {
+    /* Morango */
+    --morango-claro: #ff7698;
+    --morango-base: #f52d59;
+    --morango-escuro: #a80940;
+    --morango-texto: #fff1f4;
+
+    /* Abacate */
+    --abacate--claro: #d0f477;
+    --abacate-base: #76b82a;
+    --abacate-escuro: #285c24;
+    --abacate-texto: #f5ffdd;
+
+    /* Laranja */
+    --laranja-claro: #ffdf65;
+    --laranja-base: #ff941f;
+    --laranja-escuro: #dd4508;
+    --laranja-texto: #fff5df;
+}
+
+
 .item {
     display: none;
     width: 100%;
