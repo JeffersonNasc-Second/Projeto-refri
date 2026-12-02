@@ -3,7 +3,6 @@
 /* Configurações das Paletas de Cores*/
     
 :root {
-    box-sizing: border-box;
 
     /* Morango */
     --morango-claro: #ff7698;
@@ -28,6 +27,12 @@
     --fonte-principal: 'Poppins', sans-serif;
 }
 
+*, *::before, *::after {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
 body{
     font-family: var(--fonte-principal);
 }
@@ -45,20 +50,22 @@ body{
 }
 
 .item .title {
-    font-size: 12em;
+    font-size: clamp(14em, 16vw, 18em);
     color: #ffffff;
     position: absolute;
-    top: 50%;
+    top: 42%;
     left: 50%;
+    width: 100%;
     transform: translate(-50%, -50%);
     font-family: var(--fonte-destaque);
     font-weight: 800;
     font-style: italic;
+    letter-spacing: 4px;
+    z-index: 1;
 }
 
 .item .fruit {
     width: 90%;
-    position: absolute;
     top: 0;
     z-index: 3;
 }
@@ -102,7 +109,6 @@ body{
     border: 1px solid #eee9;
     color: #eee;
     font-size: x-large;
-    font-family: monospace;
     font-family: monospace;
     cursor: pointer;
     z-index: 4;
