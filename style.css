@@ -31,7 +31,7 @@
     top: 0;
     left: 0;
     overflow: hidden;
-    background-color: var(--background);
+    background: radial-gradient(ellipse at center, var(--claro) 0%, var(--base) 55%, var(--escuro) 100%);
 }
 
 .item .title {
@@ -51,6 +51,25 @@
     top: 0;
     z-index: 3;
 }
+
+.morango {
+    --claro: var(--morango-claro);
+    --base: var(--morango-base);
+    --escuro: var(--morango-escuro);
+}
+
+.abacate {
+    --claro: var(--abacate--claro);
+    --base: var(--abacate-base);
+    --escuro: var(--abacate-escuro);
+}
+
+.laranja {
+    --claro: var(--laranja-claro);
+    --base: var(--laranja-base);
+    --escuro: var(--laranja-escuro);
+}
+
 
 .item .refri {
     position: absolute;
