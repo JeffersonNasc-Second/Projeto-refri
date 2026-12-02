@@ -10,7 +10,7 @@
     --morango-texto: #fff1f4;
 
     /* Abacate */
-    --abacate--claro: #d0f477;
+    --abacate-claro: #d0f477;
     --abacate-base: #76b82a;
     --abacate-escuro: #285c24;
     --abacate-texto: #f5ffdd;
@@ -59,7 +59,7 @@
 }
 
 .abacate {
-    --claro: var(--abacate--claro);
+    --claro: var(--abacate-claro);
     --base: var(--abacate-base);
     --escuro: var(--abacate-escuro);
 }
