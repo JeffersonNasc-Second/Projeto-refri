@@ -154,7 +154,7 @@ body{
 #next:hover, #prev:hover {
     background: rgba(255, 255, 255, 0.18);
     border-color: rgba(255, 255, 255, 0.55);
-    transform: translate(-50%) scale(1.06);
+    transform: translateY(-50%) scale(1.06);
 }
 
 #prev{
