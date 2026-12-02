@@ -49,6 +49,32 @@ body{
     background: radial-gradient(ellipse at center, var(--claro) 0%, var(--base) 55%, var(--escuro) 100%);
 }
 
+.item::before , .item::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.10);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.item::before {
+    width: 120px;
+    height: 120px;
+    top: 18%;
+    left: 10%;
+    box-shadow: 0 0 0 18px rgba(255, 255, 255, 0.04);
+}
+
+.item::after {
+    width: 80px;
+    height: 80px;
+    right: 12%;
+    bottom: 18%;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 14px rgba(255, 255, 255, 0.03);
+}
+
 .item .title {
     font-size: clamp(14em, 16vw, 18em);
     color: #ffffff;
@@ -56,6 +82,7 @@ body{
     top: 42%;
     left: 50%;
     width: 100%;
+    text-align: center;
     transform: translate(-50%, -50%);
     font-family: var(--fonte-destaque);
     font-weight: 800;
@@ -93,6 +120,7 @@ body{
     position: absolute;
     width: 600px;
     z-index: 2;
+    filter: drop-shadow( 0 0 35px rgba(255, 255, 255, 0.25));
 
     top: 50%;
     left: 50%;
@@ -100,25 +128,39 @@ body{
 }
 
 #next, #prev {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     position: absolute;
     top: 50%;
     width: 50px;
     height: 50px;
     transform: translateY(-50%);
-    background-color: #eee9;
-    border: 1px solid #eee9;
-    color: #eee;
-    font-size: x-large;
-    font-family: monospace;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+    font-size: 1.7rem;
+    font-family: var(--fonte-principal);
+    font-weight: 500;
     cursor: pointer;
     z-index: 4;
     border-radius: 50%;
-    
+    backdrop-filter: blur(6x);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+#next:hover, #prev:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.55);
+    transform: translate(-50%) scale(1.06);
 }
 
 #prev{
-    left: 30px;
+    left: 30px;    
 }
+
 
 #next {
     right: 30px;
