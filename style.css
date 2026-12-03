@@ -74,8 +74,11 @@ body{
     height: 80px;
     right: 12%;
     bottom: 18%;
-    background: rgba(255, 255, 255, 0.08);
-    box-shadow: 0 0 0 14px rgba(255, 255, 255, 0.03);
+    background: radial-gradient(circle at 35% 35%), rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.8) 35%, rgba(255, 255, 255, 0.03) 68%, rgba(255, 255, 255, 0.015) 100%;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    box-shadow: inset -6px -8px 14px rgba(255, 255, 255, 0.03),inset 6px 8px 12px rgba(255, 255, 255, 0.08), 0 0 0 12px rgba(255, 255, 255, 0.015);
+    filter: blur(0.2px);
+
 }
 
 .item .title {
