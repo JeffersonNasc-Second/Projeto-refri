@@ -123,14 +123,32 @@ body{
 
 
 .item .refri {
-    position: absolute;
-    width: 600px;
+    position: relative;
+    width: 100%;
     z-index: 2;
-    filter: drop-shadow( 0 0 35px rgba(255, 255, 255, 0.25));
+}
 
+.refri-box {
+    position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    width: 600px;
+    z-index: 2;
+}
+
+.refri-box::after {
+    content: "";
+    position: absolute;
+    left: 30%;
+    bottom: 60px;
+    transform: translateY(-50%);
+    width: 220px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    filter: blur(14px);
+    z-index: -1;
 }
 
 #next, #prev {
