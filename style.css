@@ -211,8 +211,16 @@ body{
 }
 @media screen and (max-width: 767px) {
     .refri-box {
+        top: 55%;
         width: 85vw;
     } 
+
+    .item .title {
+        top: 20%;
+        font-size: clamp(48px, 18vw, 100px);
+        letter-spacing: 1px;
+
+    }
 }
 
 @keyframes toActive {
