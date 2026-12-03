@@ -213,13 +213,28 @@ body{
     .refri-box {
         top: 55%;
         width: 85vw;
+        z-index: 3;
     } 
 
     .item .title {
         top: 20%;
         font-size: clamp(48px, 18vw, 100px);
         letter-spacing: 1px;
+    }
 
+    .refri-box::after {
+        width: 36.7%;
+        bottom: 7%;
+        height: 8%;
+        filter: blur(12px);
+    }
+
+    .item .fruit {
+        position: absolute;
+        width: 150%;
+        top: 55%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 }
 
