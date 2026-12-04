@@ -251,6 +251,20 @@ body{
     #next {
         right: 12px;
     }
+
+    .item::before {
+        width: 20vw;
+        height: 20vw;
+        top: 30%;
+        left: 6%;
+    }
+
+    .item::after {
+        width: 14vw;
+        height: 14vw;
+        bottom: 20%;
+        right: 8%;
+    }
 }
 
 @media (hover: hover) and (pointer: fine) {
