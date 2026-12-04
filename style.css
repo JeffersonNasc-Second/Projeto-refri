@@ -53,10 +53,17 @@ body{
     grid-column: 3;
     grid-row: 1;
     justify-self: end;
-}
+    position: absolute;
+    right: 5%;
+    top: -40%;
 
-.logo a {
-    
+    text-decoration: none;
+    color: #fff;
+    font-family: var(--fonte-destaque);
+    font-size: 3rem;
+    font-style: italic;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 .menu {
