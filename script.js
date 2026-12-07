@@ -7,7 +7,7 @@ let active = 0;
 
 // arrow function
 
-next.onclick = () => {
+next.onclick = () => { // Modifica a pagina para o botão  next
     let activeOld = document.querySelector('.active');
     activeOld.classList.remove('active');
     if (active >= cont - 1) {
@@ -18,7 +18,7 @@ next.onclick = () => {
     list[active].classList.add('active');
 }
 
-prev.onclick = () => {
+prev.onclick = () => { // Modifica a pagina para o botao prev
     let activeOld = document.querySelector('.active');
     activeOld.classList.remove('active');
     if (active <= 0) { 
@@ -29,3 +29,14 @@ prev.onclick = () => {
     list[active].classList.add('active');
 }
 
+// Determina o tempo de espera da animação
+
+document.querySelectorAll('.menu a').forEach(link => {
+    link.addEventListener('click', () =>
+{;
+
+Link.classList.remove('animando');
+        void link.offsetWidth;
+        link.classList.add('animando');
+    });
+});

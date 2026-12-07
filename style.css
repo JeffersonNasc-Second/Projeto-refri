@@ -356,9 +356,22 @@ body{
 }
 
 @media (hover: none) {
-    .menu a:active::after {
+    .menu a.animando::after {
+        animation: LinhaMenu 2s ease;
+    }
+}
+
+@keyframes LinhaMenu {
+    0% {
+        width: 0;
+    }
+
+    15%, 85% {
         width: 100%;
-        transition: width 0.5s ease;
+    }
+
+    100% {
+        width: 0;
     }
 }
 
