@@ -35,7 +35,7 @@ document.querySelectorAll('.menu a').forEach(link => {
     link.addEventListener('click', () =>
 {;
 
-Link.classList.remove('animando');
+link.classList.remove('animando');
         void link.offsetWidth;
         link.classList.add('animando');
     });
