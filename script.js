@@ -31,12 +31,14 @@ prev.onclick = () => { // Modifica a pagina para o botao prev
 
 // Determina o tempo de espera da animação
 
-document.querySelectorAll('.menu a').forEach(link => {
-    link.addEventListener('click', () =>
-{;
+const links = document. querySelectorAll('.menu a');
 
-link.classList.remove('animando');
-        void link.offsetWidth;
+links.forEach(link => {
+    link.addEventListener('click', () => {
         link.classList.add('animando');
+    });
+
+    link.addEventListener('animationend', () => {
+        link.classList.remove('animando');
     });
 });
