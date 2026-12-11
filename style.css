@@ -273,6 +273,33 @@ body{
     display: block;
 }
 @media screen and (max-width: 767px) {
+
+    .cabecalho {
+        padding: 15px;
+        grid-template-columns: 1fr auto;
+    }
+
+    .menu {
+        grid-column: 1;
+        justify-self: center;
+    }
+
+    .menu ul {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 0.85rem;
+    }
+
+    .logo {
+        position: static;
+        grid-column: 2;
+        justify-self: end;
+        font-size: 2rem;
+
+    }
+
     .refri-box {
         top: 55%;
         width: 85vw;
