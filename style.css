@@ -272,6 +272,53 @@ body{
 .item.active {
     display: block;
 }
+
+.rodape {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    z-index: 5;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    color: #fff;
+    font-family: var(--fonte-principal);
+}
+
+.rodape-slogan {
+    justify-self: start;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.rodape-indicadores {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rodape-indicadores span {
+    width: 10px;
+    height: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    background: transparent;
+}
+
+.rodape-indicadores span.ativo {
+    background: #fff;
+}
+
+.rodape-creditos {
+    justify-self: end;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
 @media screen and (max-width: 767px) {
 
     .cabecalho {
