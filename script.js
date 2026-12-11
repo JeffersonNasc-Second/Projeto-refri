@@ -2,32 +2,51 @@ let list = document.querySelectorAll('.item');
 let next = document.getElementById('next');
 let prev = document.getElementById('prev');
 
+const indicadores = document.querySelectorAll('.rodape-indicadores span');
+
 let cont = list.length;
 let active = 0;
 
 // arrow function
 
+function atualizarSabor() {
+    list.forEach(item => {
+        item.classList.remove('active');
+    });
+
+    indicadores.forEach(indicador => {
+        indicador.classList.remove('ativo');
+    });
+
+    list[active].classList.add('active');
+    indicadores[active].classList.add('ativo');
+}
+
 next.onclick = () => { // Modifica a pagina para o botão  next
-    let activeOld = document.querySelector('.active');
-    activeOld.classList.remove('active');
     if (active >= cont - 1) {
         active = 0;
     } else {
         active++;
     }
-    list[active].classList.add('active');
-}
+    atualizarSabor();
+};
 
 prev.onclick = () => { // Modifica a pagina para o botao prev
-    let activeOld = document.querySelector('.active');
-    activeOld.classList.remove('active');
     if (active <= 0) { 
         active = cont - 1;
     } else {
         active--;
     }
-    list[active].classList.add('active');
-}
+    atualizarSabor();
+};
+
+// Navegação pelos indicadores
+indicadores.forEach((indicador, index) => {
+    indicador.addEventListener('click', () => {
+        active = index;
+        atualizarSabor();
+    });
+});
 
 // Determina o tempo de espera da animação
 
