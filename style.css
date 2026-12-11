@@ -404,6 +404,38 @@ body{
         bottom: 20%;
         right: 8%;
     }
+
+    .rodape {
+        padding: 15px  20px;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 15px;
+        column-gap: 20px;
+    }
+
+    .rodape-slogan {
+        width: 25vw;
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        font-size: 0.75rem;
+    }
+
+    .rodape-indicadores {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        justify-content: center;
+        gap: 18px;
+        
+    }
+
+    .rodape-creditos {
+        width: 25vw;
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: end;
+        font-size: 0.75rem;
+        text-align: right;
+    }
 }
 
 @media (hover: hover) and (pointer: fine) {
