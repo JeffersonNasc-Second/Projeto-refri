@@ -429,7 +429,7 @@ body{
     }
 
     .rodape-creditos {
-        width: 35vw;
+        width: 40vw;
         grid-column: 2;
         grid-row: 2;
         justify-self: end;
