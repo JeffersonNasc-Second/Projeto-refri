@@ -2,7 +2,7 @@ let list = document.querySelectorAll('.item');
 let next = document.getElementById('next');
 let prev = document.getElementById('prev');
 
-const indicadores = document.querySelectorAll('.rodape-indicadores span');
+const indicadores = document.querySelectorAll('.rodape-indicadores button');
 
 let cont = list.length;
 let active = 0;
@@ -20,6 +20,10 @@ function atualizarSabor() {
 
     list[active].classList.add('active');
     indicadores[active].classList.add('ativo');
+
+    indicadores.forEach((indicador, index) => {
+        indicador.setAttribute('aria-pressed', index === active);
+    });
 }
 
 next.onclick = () => { // Modifica a pagina para o botão  next
