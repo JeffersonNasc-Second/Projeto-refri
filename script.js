@@ -65,3 +65,13 @@ links.forEach(link => {
         link.classList.remove('animando');
     });
 });
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') {
+        next.click();
+    }
+
+    if (event.key === 'ArrowLeft') {
+        prev.click();
+    }
+});
