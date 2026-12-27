@@ -75,3 +75,27 @@ document.addEventListener('keydown', (event) => {
         prev.click();
     }
 });
+
+const areaSwipe = document.querySelectorAll('main');
+
+let inicioX = 0;
+let fimX = 0;
+
+areaSwipe.addEventListener('touchstart', (event) => {
+    inicioX = event.touches[0].clientX;
+});
+
+areaSwipe.addEventListener('touchend', (event) => {
+    fimX = event.changedTouches[0].clientX;
+
+    let distancia = fimX - inicioX;
+
+    if (distancia > 60) {
+        prev.click();
+    }
+
+    if (distancia < -60) {
+        next.click();
+    }
+});
+
