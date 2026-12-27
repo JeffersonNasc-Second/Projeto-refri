@@ -117,7 +117,7 @@ body{
     z-index: 0;
 }
 
-item.entrada-esquerda {
+.item.entrada-esquerda {
     --entrada-titulo: -30px;
 }
 
