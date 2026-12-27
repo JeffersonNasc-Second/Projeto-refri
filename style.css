@@ -117,6 +117,10 @@ body{
     z-index: 0;
 }
 
+item.entrada-esquerda {
+    --entrada-titulo: -30px;
+}
+
 .item::before , .item::after {
     content: "";
     position: absolute;
@@ -506,12 +510,26 @@ body{
     100% { transform: translateY(0px); }
 }
 
+@keyframes entradaTitulo {
+    from {
+        translate: var(--entrada-titulo, 30px) 0;
+        scale: 0.94;
+        opacity: 0;
+    }
+
+    to {
+        translate: 0 0;
+        scale: 1;
+        opacity: 1;
+    }
+}
+
 .item.active img.fruit {
     animation: toActive 0.5s ease-in-out 1;
 }
 
 .item.active .title {
-    animation: toActive 0.5s ease-in-out 1;
+    animation: entradaTitulo 0.4s ease-out 0.1s both;
 }
 
 .item.active .refri {

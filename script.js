@@ -9,7 +9,7 @@ let active = 0;
 
 // arrow function
 
-function atualizarSabor() {
+function atualizarSabor(direcao = 'direita') {
     list.forEach(item => {
         item.classList.remove('active');
     });
@@ -17,6 +17,11 @@ function atualizarSabor() {
     indicadores.forEach(indicador => {
         indicador.classList.remove('ativo');
     });
+
+    list[active].classList.toggle(
+        'entrada-esquerda',
+        direcao === 'esquerda'
+    );
 
     list[active].classList.add('active');
     indicadores[active].classList.add('ativo');
@@ -32,7 +37,7 @@ next.onclick = () => { // Modifica a pagina para o botão  next
     } else {
         active++;
     }
-    atualizarSabor();
+    atualizarSabor('direita');
 };
 
 prev.onclick = () => { // Modifica a pagina para o botao prev
@@ -41,14 +46,21 @@ prev.onclick = () => { // Modifica a pagina para o botao prev
     } else {
         active--;
     }
-    atualizarSabor();
+    atualizarSabor('esquerda');
 };
 
 // Navegação pelos indicadores
 indicadores.forEach((indicador, index) => {
     indicador.addEventListener('click', () => {
+
+        let direcao = 'direita';
+
+        if (index < active) {
+            direcao = 'esquerda';
+        }
+
         active = index;
-        atualizarSabor();
+        atualizarSabor(direcao);
     });
 });
 
