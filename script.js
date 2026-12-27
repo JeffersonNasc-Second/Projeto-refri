@@ -76,7 +76,7 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
-const areaSwipe = document.querySelectorAll('main');
+const areaSwipe = document.querySelector('main');
 
 let inicioX = 0;
 let fimX = 0;
