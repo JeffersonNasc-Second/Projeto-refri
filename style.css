@@ -248,7 +248,7 @@ body{
     cursor: pointer;
     z-index: 4;
     border-radius: 50%;
-    backdrop-filter: blur(6x);
+    backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     transition: border-color 0.25s ease, transform 0.25s ease;
